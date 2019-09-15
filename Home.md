@@ -14,8 +14,8 @@ The original dasBlog Engine had three configuration files and we have emulated t
 
 Additional information on each these config files can be found here:-
 - [site.{Environment}.config](https://github.com/poppastring/dasblog-core/wiki/1.-Site-Configuration)
-- [siteSecurity.{Environment}.config](https://github.com/poppastring/dasblog-core/wiki/2.-Site-Security-Configuration)
 - [meta.{Environment}.config](https://github.com/poppastring/dasblog-core/wiki/3.-Meta-Configuration)
+- [siteSecurity.{Environment}.config](https://github.com/poppastring/dasblog-core/wiki/2.-Site-Security-Configuration)
 
 We have also added a configuration file designed to redirect from old dasblog URLs (.aspx), this would allow old dasBlog URLs to be successfully redirected (HTTP 301) to the new URL format.
 - [IISUrlRewrite.{Environment}.config](https://github.com/poppastring/dasblog-core/wiki/4.-IIS-URL-Rewrite-Configuration)
