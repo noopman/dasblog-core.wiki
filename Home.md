@@ -23,4 +23,4 @@ We have also added a configuration file designed to redirect from old dasblog UR
 ## "Themes" folder
 Sub folders in the Themes folder each represents the name and the content of a theme. The default distribution of dasBlog core comes with three themes (dasblog, fulcrum and median).
 
-Additional information on [Themes and how to configure them can be found here]().
+Additional information on [Themes and how to configure them can be found here](https://github.com/poppastring/dasblog-core/wiki/5.-Theme-Design).
