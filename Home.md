@@ -5,7 +5,7 @@ One of the primary goals of this project is to preserve the essence of the origi
 The main folder structure of the site consist of three folders **Content**, **Config** and **Themes**.
 
 ## "Content" folder
-The content folder contains all the files necessary for your blog posts this includes XML files with the content and attributes of the blog post, files are named as follows "2019-08-15.dayentry.xml". It also contains all the images uploaded with the blog post during creation and editing in a _binary_ sub folder.
+The content folder contains all the files necessary for your blog posts this includes XML files, with the content and attributes of the blog post. The XML name file format are named as follows "2019-08-15.dayentry.xml". It also contains all the images uploaded with the blog post during creation and editing in a _binary_ sub folder.
 
 The Content folder structure is compatible with the [original dasBlog Engine](https://github.com/shanselman/dasblog) and any files can be directly copied in place.
 
