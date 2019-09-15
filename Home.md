@@ -13,13 +13,12 @@ The Content folder structure is compatible with the [original dasBlog Engine](ht
 The original dasBlog Engine had three configuration files and we have emulated the essence, however, they may not be fully compatible. For convenience during deployment files are named based on the environment, for example, for a "Production" environment dasBlog core looks for "site.Production.config".
 
 Additional information can be found here:-
-- site.{Environment}.config
-- meta.{Environment}.config
-- siteSecurity.{Environment}.config
+- [site.{Environment}.config](https://github.com/poppastring/dasblog-core/wiki/1.-Site-Configuration)
+- [meta.{Environment}.config](https://github.com/poppastring/dasblog-core/wiki/2.-Site-Security-Configuration)
+- [siteSecurity.{Environment}.config](https://github.com/poppastring/dasblog-core/wiki/3.-Meta-Configuration)
 
 We have also added a configuration file designed to redirect from old dasblog URL (.aspx), this would allow old dasBlog URLs to be successfully redirected to the new URL format.
-
-- IISUrlRewrite.{Environment}.config
+- [IISUrlRewrite.{Environment}.config](https://github.com/poppastring/dasblog-core/wiki/4.-IIS-URL-Rewrite-Configuration)
 
 ### Themes
 
