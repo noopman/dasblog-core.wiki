@@ -12,7 +12,7 @@ The Content folder structure is compatible with the [original dasBlog Engine](ht
 ## "Config" folder
 The original dasBlog Engine had three configuration files and we have emulated the essence, however, they may not be fully compatible. For convenience during deployment files are named based on the environment, for example, for a "Production" environment dasBlog core looks for "site.Production.config".
 
-Additional information can be found here:-
+Additional information on each these config files can be found here:-
 - [site.{Environment}.config](https://github.com/poppastring/dasblog-core/wiki/1.-Site-Configuration)
 - [meta.{Environment}.config](https://github.com/poppastring/dasblog-core/wiki/2.-Site-Security-Configuration)
 - [siteSecurity.{Environment}.config](https://github.com/poppastring/dasblog-core/wiki/3.-Meta-Configuration)
