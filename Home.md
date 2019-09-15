@@ -1,6 +1,6 @@
 The DasBlog Blogging Engine reintroduced with ASP.NET Core.
 
-One of the primary goals of this project is to preserve the essence of the original dasBlog engine while taking advantage of the modern cross platform goodness of .NET Core. We will also use a more modern 
+One of the primary goals of this project is to preserve the essence of the original dasBlog engine while taking advantage of the modern cross platform goodness of .NET Core (we will also use a more modern URL format)
 
 The main folder structure of the site consist of the three folders **Content**, **Config** and **Themes**.
 
