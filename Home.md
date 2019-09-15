@@ -4,12 +4,12 @@ One of the primary goals of this project is to preserve the essence of the origi
 
 The main folder structure of the site consist of the three folders **Content**, **Config** and **Themes**.
 
-### Content
+## "Content" folder
 The content folder contains all the files necessary for your blog posts this includes XML files with the content and attributes of the blog post, files are named as follows "2019-08-15.dayentry.xml". It also contains all the images uploaded with the blog post during creation and editing in a _binary_ sub folder.
 
 The Content folder structure is compatible with the [original dasBlog Engine](https://github.com/shanselman/dasblog) and any files can be directly copied in place.
 
-### Config
+## "Config" folder
 The original dasBlog Engine had three configuration files and we have emulated the essence, however, they may not be fully compatible. For convenience during deployment files are named based on the environment, for example, for a "Production" environment dasBlog core looks for "site.Production.config".
 
 Additional information can be found here:-
@@ -20,5 +20,5 @@ Additional information can be found here:-
 We have also added a configuration file designed to redirect from old dasblog URL (.aspx), this would allow old dasBlog URLs to be successfully redirected to the new URL format.
 - [IISUrlRewrite.{Environment}.config](https://github.com/poppastring/dasblog-core/wiki/4.-IIS-URL-Rewrite-Configuration)
 
-### Themes
+## "Themes" folder
 
