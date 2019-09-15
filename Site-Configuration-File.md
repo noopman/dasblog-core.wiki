@@ -1,4 +1,4 @@
-The site.config file resides in your {webroot}/config/ directory. Your blog will not work properly until you configure these settings.
+The site.{Environment}.config file resides in your {webroot}/config/ directory. Your blog will not work properly until you configure these settings.
 
 The following are the settings that are currently in use for dasblog-core:
 
