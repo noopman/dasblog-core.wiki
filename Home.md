@@ -5,9 +5,9 @@ One of the primary goals of this project is to preserve the essence of the origi
 The folder structure of the site consist of three folders **Content**, **Config** and **Themes**.
 
 ## "Content" folder
-The content folder contains all the files necessary for your blog posts this includes XML files, with the content and attributes of the blog post. The XML name file format are named as follows "2019-08-15.dayentry.xml". It also contains all the images uploaded with the blog post during creation and editing in a _binary_ sub folder.
+The _Content _folder contains all the files necessary for your blog posts this includes XML files, with the content and attributes of the blog post. The XML name file format are named as follows "2019-08-15.dayentry.xml". It also contains all the images uploaded with the blog post during creation and editing in a _binary_ sub folder.
 
-The Content folder structure is compatible with the [original dasBlog Engine](https://github.com/shanselman/dasblog) and any files can be directly copied in place.
+The _Content _folder structure is compatible with the [original dasBlog Engine](https://github.com/shanselman/dasblog) and any files can be directly copied in place.
 
 ## "Config" folder
 The original dasBlog Engine had three configuration files and we have emulated the essence, however, they may not be fully compatible. For convenience during deployment files are named based on the environment, for example, for a "Production" environment dasBlog core looks for "site.Production.config".
@@ -21,6 +21,6 @@ We have also added a configuration file designed to redirect from old dasblog UR
 - [IISUrlRewrite.{Environment}.config](https://github.com/poppastring/dasblog-core/wiki/4.-IIS-URL-Rewrite-Configuration)
 
 ## "Themes" folder
-Sub folders in the Themes folder each represents the name and the content of a theme. The default distribution of dasBlog core comes with three themes (dasblog, fulcrum and median). In order to switch themes you will need to modify the _Theme_ element in the [Site Configuration file](https://github.com/poppastring/dasblog-core/wiki/1.-Site-Configuration).
+Sub folders in the _Themes_ folder each represents the name and the content of a theme. The default distribution of dasBlog core comes with three themes (dasblog, fulcrum and median). In order to switch themes you will need to modify the _Theme_ element in the [Site Configuration file](https://github.com/poppastring/dasblog-core/wiki/1.-Site-Configuration).
 
 Additional information on [how to create and configure themes can be found here](https://github.com/poppastring/dasblog-core/wiki/5.-Theme-Design).
