@@ -10,7 +10,9 @@ The _Content_ folder contains all the files necessary for your blog posts this i
 The _Content_ folder structure is compatible with the [original dasBlog Engine](https://github.com/shanselman/dasblog) and any files can be directly copied in place.
 
 ## "Config" folder
-The original dasBlog Engine had three configuration files and we have emulated the essence, however, they may not be fully compatible. For convenience during deployment files are named based on the environment, for example, for a "Production" environment dasBlog core looks for "site.Production.config".
+The original dasBlog Engine had three configuration files and we have emulated the essence, however, they may not be fully compatible.
+
+For convenience during deployment files are named based on the environment, for example, for a "Production" environment dasBlog core looks for "site.Production.config".
 
 Additional information on each these config files can be found here:-
 - [site.{Environment}.config](https://github.com/poppastring/dasblog-core/wiki/1.-Site-Configuration)
