@@ -2,7 +2,7 @@ The DasBlog Blogging Engine reintroduced with ASP.NET Core.
 
 One of the primary goals of this project is to preserve the essence of the original dasBlog engine while taking advantage of the modern cross platform goodness of .NET Core. If you are a dasBlog classic users the transition to dasBlog Core should be really straightforward.
 
-The folder structure of the site consist of **[Content](https://github.com/poppastring/dasblog-core/wiki#content-folder)**, **[Config](https://github.com/poppastring/dasblog-core/wiki#config-folder)** and **[Themes]( https://github.com/poppastring/dasblog-core/wiki#themes-folder)** folders.
+The folder structure of the site consists of **[Content](https://github.com/poppastring/dasblog-core/wiki#content-folder)**, **[Config](https://github.com/poppastring/dasblog-core/wiki#config-folder)** and **[Themes]( https://github.com/poppastring/dasblog-core/wiki#themes-folder)** folders.
 
 ## "Content" folder
 The _Content_ folder contains all the files necessary for your blog posts this includes XML files, with the content and attributes of the blog post. The XML name file format are named as follows "2019-08-15.dayentry.xml". It also contains all the images uploaded with the blog post during creation and editing in a _binary_ sub folder.
