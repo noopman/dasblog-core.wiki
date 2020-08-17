@@ -9,4 +9,4 @@ In developing this project we attempted to follow some [fundamental principles](
 - Do not be afraid to abandon features/projects that are easily solved with a NuGet package (Pop3, CAPTCHA, Noda Time, etc.)
 - Let's use Razor for "Themes"
 - Port the custom logging solution to use .NET Core
-- DI all the things (avoid massive static objects)
+- DI (Dependency Injection) all the things (avoid massive static objects)
