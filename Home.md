@@ -1,4 +1,4 @@
-DasBlog Core - The DasBlog Blogging Engine reintroduced with ASP.NET Core.
+DasBlog Core - The DasBlog blogging Engine reintroduced with ASP.NET Core.
 
 One of the primary goals of this project is to preserve the essence of the original DasBlog engine while taking advantage of the modern cross platform goodness of .NET Core. If you are a DasBlog classic users the transition to DasBlog Core should be really straightforward.
 
